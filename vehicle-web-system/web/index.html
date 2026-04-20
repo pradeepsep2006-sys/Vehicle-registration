@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Registry | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="icon">🚗</span>
+                <h1>Vehicle<span>Registry</span></h1>
+            </div>
+            <p class="subtitle">Management System v1.0</p>
+        </header>
+
+        <main>
+            <section class="registration-panel">
+                <div class="card">
+                    <h2>Register New Vehicle</h2>
+                    <form id="vehicleForm">
+                        <div class="form-group">
+                            <label>Registration Number</label>
+                            <input type="text" id="regNo" placeholder="e.g. TS-09-EA-1234" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Owner Name</label>
+                            <input type="text" id="ownerName" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Vehicle Type</label>
+                                <select id="vehicleType">
+                                    <option value="Sedan">Sedan</option>
+                                    <option value="SUV">SUV</option>
+                                    <option value="Hatchback">Hatchback</option>
+                                    <option value="Truck">Truck</option>
+                                    <option value="Bike">Bike</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Model</label>
+                                <input type="text" id="model" placeholder="e.g. Tesla Model 3" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Register Vehicle</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="display-panel">
+                <div class="card">
+                    <div class="card-header">
+                        <h2>All Registrations</h2>
+                        <button id="refreshBtn" class="btn-secondary">Refresh</button>
+                    </div>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Reg Number</th>
+                                    <th>Owner</th>
+                                    <th>Type</th>
+                                    <th>Model</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="vehicleTableBody">
+                                <!-- Data injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
